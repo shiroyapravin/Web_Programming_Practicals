@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practical 5</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        /* Internal CSS Example */
+        .internal-box {
+            border: 2px solid green;
+            margin: 20px;
+            padding: 15px;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Vidhyadeep University</h1>
+        <h2>Subject: Web Programming Practical - 002305606</h2>
+        <p><b>Student Name:</b> Pravin S.</p>
+        <p><b>Enrollment Number:</b> 230202310001</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li>
+                <a href="#">HTML Practicals</a>
+                <ul>
+                    <li><a href="/HTML/p1.html">Practical 1</a></li>
+                    <li><a href="/HTML/p2.html">Practical 2</a></li>
+                    <li><a href="/HTML/p3.html">Practical 3</a></li>
+                    <li><a href="/HTML/p4.html">Practical 4</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#">CSS Practicals</a>
+                <ul>
+                    <li><a href="/HTML/p5.html">Practical 5</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#">JavaScript Practicals</a>
+                <ul>
+                    <li><a href="/HTML/p6.html">Practical 6</a></li>
+                    <li><a href="/HTML/p7.html">Practical 7</a></li>
+                    <li><a href="/HTML/p8.html">Practical 8</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#">PHP Practicals</a>
+                <ul>
+                    <li><a href="/HTML/p9.html">Practical 9</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#">Database Practicals</a>
+                <ul>
+                    <li><a href="/HTML/p10.html">Practical 10</a></li>
+                    <li><a href="/HTML/p11.html">Practical 11</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <section>
+        <p>Practical 5</p>
+
+        <article>
+            <h2>Aim</h2>
+            <p>Develop HTML Page using CSS which cover color, text, font, border, box, and margin (internal external
+                inline style sheet).</p>
+        </article>
+
+        <article>
+            <h2>CSS Examples</h2>
+
+            <h3>Inline CSS Example</h3>
+            <p style="color: red; font-size: 18px; text-decoration: underline;">This paragraph uses inline CSS for
+                color, font size, and text decoration.</p>
+            <pre>
+&lt;p style="color: red; font-size: 18px; text-decoration: underline;"&gt;...&lt;/p&gt;
+            </pre>
+
+            <h3>Internal CSS Example (in head)</h3>
+            <div class="internal-box">
+                This div uses internal CSS demonstrating border, margin, padding, font-family, and text-alignment.
+                This effectively shows the box model.
+            </div>
+            <pre>
+&lt;style&gt;
+    .internal-box {
+        border: 2px solid green;
+        margin: 20px;
+        padding: 15px;
+        font-family: Arial, sans-serif;
+        text-align: center;
+    }
+&lt;/style&gt;
+
+&lt;div class="internal-box"&gt;...&lt;/div&gt;
+            </pre>
+
+            <h3>External CSS Example</h3>
+            <p>External CSS is linked via the &lt;link&gt; tag in the head portion of this HTML document.</p>
+            <pre>
+&lt;link rel="stylesheet" href="style.css"&gt;
+            </pre>
+        </article>
+    </section>
+
+    <footer>
+        <p>Web Programming Practicals</p>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+
+</html>
